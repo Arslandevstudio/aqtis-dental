@@ -8,12 +8,12 @@ export type PlanId = 'basic' | 'complete' | 'signature';
 export type RoleId = 'lead' | 'aesthetic' | 'surgeon' | 'coordinator';
 
 export const services: { id: ServiceId; image: string; priceFrom: number }[] = [
-  { id: 'implant', image: '/images/service-implant.webp', priceFrom: 280000 },
-  { id: 'whitening', image: '/images/service-whitening.webp', priceFrom: 95000 },
-  { id: 'veneers', image: '/images/service-veneers.webp', priceFrom: 180000 },
-  { id: 'rootcanal', image: '/images/service-rootcanal.webp', priceFrom: 60000 },
-  { id: 'hygiene', image: '/images/service-hygiene.webp', priceFrom: 30000 },
-  { id: 'aligners', image: '/images/service-aligners.webp', priceFrom: 950000 },
+  { id: 'implant', image: 'images/service-implant.webp', priceFrom: 280000 },
+  { id: 'whitening', image: 'images/service-whitening.webp', priceFrom: 95000 },
+  { id: 'veneers', image: 'images/service-veneers.webp', priceFrom: 180000 },
+  { id: 'rootcanal', image: 'images/service-rootcanal.webp', priceFrom: 60000 },
+  { id: 'hygiene', image: 'images/service-hygiene.webp', priceFrom: 30000 },
+  { id: 'aligners', image: 'images/service-aligners.webp', priceFrom: 950000 },
 ];
 
 export const plans: { id: PlanId; price: number; from?: boolean; featured?: boolean }[] = [
@@ -36,9 +36,9 @@ export const team: { id: RoleId; name: string; years?: number }[] = [
 ];
 
 export const images = {
-  team: '/images/team.webp',
-  interior: '/images/clinic-interior.webp',
-  fallbackHero: '/fallback/hero.webp',
+  team: 'images/team.webp',
+  interior: 'images/clinic-interior.webp',
+  fallbackHero: 'fallback/hero.webp',
 };
 
 /** Format tenge: 45000 → "45 000 ₸" (thin no-break spaces) */

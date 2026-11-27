@@ -78,7 +78,7 @@ export const SceneLayer = forwardRef<HTMLDivElement, Props>(function SceneLayer(
       <div className="scene-fixed" role="img" aria-label={t.a11y.scene}>
         <img
           src={images.fallbackHero}
-          srcSet={`/fallback/hero-mobile.webp 900w, ${images.fallbackHero} 1920w`}
+          srcSet={`fallback/hero-mobile.webp 900w, ${images.fallbackHero} 1920w`}
           sizes="(max-aspect-ratio: 1/1) 900px, 100vw"
           alt=""
           fetchPriority="high"

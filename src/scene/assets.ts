@@ -2,10 +2,10 @@
  * Asset manifest for the 3D scene + a progress-reporting prefetcher.
  * Prefetching warms the HTTP cache, so when the WebGL scene boots its loaders resolve instantly.
  */
-export const TOOTH_URL = '/models/tooth.glb';
-export const HDRI_URL = '/hdri/meadow_1k.hdr';
-export const PANO_HI = '/hdri/meadow_4k.webp';
-export const PANO_LO = '/hdri/meadow_2k.webp';
+export const TOOTH_URL = 'models/tooth.glb';
+export const HDRI_URL = 'hdri/meadow_1k.hdr';
+export const PANO_HI = 'hdri/meadow_4k.webp';
+export const PANO_LO = 'hdri/meadow_2k.webp';
 
 export function sceneAssets(hiRes: boolean) {
   return [TOOTH_URL, HDRI_URL, hiRes ? PANO_HI : PANO_LO];

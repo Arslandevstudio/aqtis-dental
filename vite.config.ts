@@ -34,6 +34,8 @@ function captureEndpoint(): Plugin {
 
 export default defineConfig({
   plugins: [react(), tailwindcss(), captureEndpoint()],
+  // relative base: works at a domain root and under a sub-path such as GitHub Pages /aqtis-dental/
+  base: './',
   build: {
     target: 'es2022',
     chunkSizeWarningLimit: 1600,
